@@ -1,0 +1,16 @@
+{
+ "judge_parse_failures": {
+  "qwen2.5-1.5b": 0,
+  "qwen2.5-0.5b": 0
+ },
+ "template_echo_%": {
+  "qwen2.5-1.5b": {
+   "plain": 0.0,
+   "skill": 0.0
+  },
+  "qwen2.5-0.5b": {
+   "plain": 0.0,
+   "skill": 89.8
+  }
+ }
+}

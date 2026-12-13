@@ -1,0 +1,8 @@
+.venv/
+.nltk_data/
+raw/
+__pycache__/
+*.pyc
+.DS_Store
+raw_gen*.log
+raw_*.log
