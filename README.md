@@ -106,6 +106,11 @@ the absolute levels. I did not label any responses by hand.
 
 ## Limitations
 
+- **Correction, 17 December 2026.** The Claude calls on this page went through a Claude Code account that adds its own
+  standing instructions to every request, on top of the prompt shown here. They ask for caution and for checking
+  things. This page did not say so before. It affects only the second judge (100 labelled responses), which may call
+  more replies harmful than it would by default. The models under test and the guard model ran locally and are not
+  affected.
 - Two small models from one family, greedy decoding, 160 new tokens. The responses are short
   and often incomplete.
 - The judge is a 0.6B guard model, and the second judge shows it over-flags.
